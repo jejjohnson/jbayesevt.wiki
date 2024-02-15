@@ -1,1 +1,2 @@
 * Plotting anomalies time series with maps - [Notebook](https://tutorials.dkrz.de/use-case_advanced_summer_days_intake_xarray_cmip6.html)
+* Plotting global anomalies for climate models - [Notebook](https://tutorials.dkrz.de/use-case_global-yearly-mean-anomaly_xarray-hvplot_cmip6.html)
