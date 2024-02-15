@@ -45,6 +45,7 @@
 
 * [xarray-docs](https://docs.xarray.dev/en/stable/user-guide/computation.html#coarsen-large-arrays)
 * xcdat for geospatial weighted averaging - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/spatial-average.html)
+* climatology with coarsen - [Notebook](https://climate-cms.org/posts/2021-07-29-coarsen_climatology.html)
 
 ***
 
