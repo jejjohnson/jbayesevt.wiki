@@ -11,6 +11,14 @@
 
 - S1, S2 GEE - [GEE Website](https://developers.google.com/earth-engine/datasets/catalog/sentinel)
 
+#### MODIS
+
+- MODIS L2+ - [GEE Website](https://developers.google.com/earth-engine/datasets/catalog/modis)
+
+#### LANDSAT
+
+- Landsat Collection - [GEE Website](https://developers.google.com/earth-engine/datasets/catalog/landsat)
+
 ***
 ### Weather Stations
 
