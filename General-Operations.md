@@ -1,8 +1,26 @@
 
+**Core Operations**
+* Input
+* Split
+* Apply
+* Combine
+
+![Core Operations in xarray](https://comptools.climatematch.io/_images/t5_split_apply_combine.png)
+
+**High-Level Operations**
+* Resample 
+* Coarsen
+* Rolling
+
+**Recipes**
+* Climatology
+* Anomalies
+* Regridding
+
 
 ***
 
-**Resampling**
+## **Resampling**
 
 > This will be useful for selecting the min/max values of a time series possibly over a given threshold.
 
@@ -13,7 +31,7 @@
 
 ***
 
-**Coarsen**
+## **Coarsen**
 
 > This will be useful for selecting the min/max values of a spatial field possibly over a given threshold.
 
@@ -22,7 +40,7 @@
 
 ***
 
-**Rolling**
+## **Rolling**
 
 > This is useful for capturing events with memory.
 
@@ -31,7 +49,7 @@
 
 ***
 
-**Counting Exceedences**
+### **Counting Exceedences**
 
 > This will be a string of operations but we essentially want a workflow to count the number of occurrences given a specific threshold.
 
@@ -41,13 +59,13 @@
 
 ***
 
-**Regions**
+### **Regions**
 
 * regions and zonal statistics - [Notebook](https://climate-cms.org/posts/2023-07-05-select-region-shapefile.html)
 
 ***
 
-**Climatology**
+### **Climatology**
 
 * Calculating Seasonality with selectors and masks - [Notebook](https://climate-cms.org/posts/2023-11-04-seasonal-means.html)
 * Removing Climatology with mapping - [Notebook](https://earth-env-data-science.github.io/lectures/xarray/xarray-part2.html)
@@ -59,7 +77,7 @@
 
 ***
 
-**Anomalies**
+### **Anomalies**
 
 * Calculating Anomalies with Climatology and Weighted Means - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial6.html)
 * xcdat for anomalies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
