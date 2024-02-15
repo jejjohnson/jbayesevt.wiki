@@ -55,6 +55,7 @@
 * Simple Example with Hostorical Period - [Notebook](https://tutorials.dkrz.de/use-case_ensemble-analysis_intake-xarray_cmip6.html)
 * Simple Climatology - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial5.html)
 * xcdat for climatologies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
+* Extended Tutorial - [CDS Docs](https://ecmwf-projects.github.io/copernicus-training-c3s/reanalysis-climatology.html)
 
 ***
 
@@ -62,6 +63,7 @@
 
 * Calculating Anomalies with Climatology and Weighted Means - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial6.html)
 * xcdat for anomalies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
+* Extended Tutorial - [CDS Website](https://ecmwf-projects.github.io/copernicus-training-c3s/reanalysis-climatology.html)
 
 
 ***
