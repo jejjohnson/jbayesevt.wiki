@@ -53,10 +53,11 @@
 * Calculating ENSO with xarray - [Pythia](https://foundations.projectpythia.org/core/xarray/enso-xarray.html)
 * Simple Example with Hostorical Period - [Notebook](https://tutorials.dkrz.de/use-case_ensemble-analysis_intake-xarray_cmip6.html)
 * Simple Climatology - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial5.html)
-
+* xcdat for climatologies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
 
 ***
 
 **Anomalies**
 
 * Calculating Anomalies with Climatology and Weighted Means - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial6.html)
+* xcdat for anomalies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
