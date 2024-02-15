@@ -100,6 +100,7 @@
 * Calculating Anomalies with Climatology and Weighted Means - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial6.html)
 * xcdat for anomalies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
 * Extended Tutorial - [CDS Website](https://ecmwf-projects.github.io/copernicus-training-c3s/reanalysis-climatology.html)
+* Calculating Climatology & Anomalies with Dask - [Gist](https://gist.github.com/rabernat/30e7b747f0e3583b5b776e4093266114)
 
 
 ***
