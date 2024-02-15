@@ -17,3 +17,12 @@
 > This will be useful for selecting the min/max values of a spatial field possibly over a given threshold.
 
 * [xarray-docs](https://docs.xarray.dev/en/stable/user-guide/computation.html#coarsen-large-arrays)
+
+
+***
+
+**Counting Exceedences**
+
+> This will be a string of operations but we essentially want a workflow to count the number of occurrences given a specific threshold.
+
+* count occurrences over threshold - [xarray-stackoverflow](https://stackoverflow.com/questions/62698837/calculating-percentile-for-each-gridpoint-in-xarray)
