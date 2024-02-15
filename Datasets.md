@@ -8,6 +8,16 @@
 * GUI Downloaded - [Webpage](https://home.chpc.utah.edu/~u0553130/Brian_Blaylock/cgi-bin/goes16_download.cgi)
 
 ***
+### Weather Stations
+
+- Berkeley Earth - [Website](https://berkeleyearth.org/)
+- E-OBS - [Website](https://climate.copernicus.eu/events) | [CDS](https://cds.climate.copernicus.eu/cdsapp#!/dataset/insitu-gridded-observations-europe?tab=overview)
+- AEMET - [Website](https://www.aemet.es/en/datos_abiertos/AEMET_OpenData)
+- CCI ESA - [Website](https://climate.esa.int/en/data/#/dashboard)
+
+***
+## Simulations
+
 
 **CMIP**
 
