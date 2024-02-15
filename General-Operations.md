@@ -21,6 +21,15 @@
 
 ***
 
+**Rolling**
+
+> This is useful for capturing events with memory.
+
+* Calculating heatwaves with rolling - [gist](https://gist.github.com/ScottWales/dd9358bea2547c99e46b197bc9f53d21)
+
+
+***
+
 **Counting Exceedences**
 
 > This will be a string of operations but we essentially want a workflow to count the number of occurrences given a specific threshold.
