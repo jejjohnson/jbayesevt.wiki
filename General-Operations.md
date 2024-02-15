@@ -101,6 +101,7 @@
 * xcdat for anomalies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
 * Extended Tutorial - [CDS Website](https://ecmwf-projects.github.io/copernicus-training-c3s/reanalysis-climatology.html)
 * Calculating Climatology & Anomalies with Dask - [Gist](https://gist.github.com/rabernat/30e7b747f0e3583b5b776e4093266114)
+* Rainfall Anomalies and Climatology with Dask - [Notebook](https://docs.digitalearthafrica.org/sandbox/notebooks/Real_world_examples/Rainfall_anomaly_CHIRPS.html)
 
 
 ***
