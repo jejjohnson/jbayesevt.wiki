@@ -5,7 +5,11 @@
 * Apply
 * Combine
 
+<details>
+
 ![Core Operations in xarray](https://comptools.climatematch.io/_images/t5_split_apply_combine.png)
+
+</details>
 
 **High-Level Operations**
 * Resample 
