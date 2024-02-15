@@ -1,0 +1,1 @@
+* Plotting anomalies time series with maps - [Notebook](https://tutorials.dkrz.de/use-case_advanced_summer_days_intake_xarray_cmip6.html)
