@@ -34,3 +34,9 @@
 **Regions**
 
 * regions and zonal statistics - [Notebook](https://climate-cms.org/posts/2023-07-05-select-region-shapefile.html)
+
+***
+
+**Climatology**
+
+* Calculating Seasonality with selectors and masks - [Notebook](https://climate-cms.org/posts/2023-11-04-seasonal-means.html)
