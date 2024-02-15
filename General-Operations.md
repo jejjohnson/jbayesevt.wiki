@@ -40,3 +40,4 @@
 **Climatology**
 
 * Calculating Seasonality with selectors and masks - [Notebook](https://climate-cms.org/posts/2023-11-04-seasonal-means.html)
+* Removing Climatology with mapping - [Notebook](https://earth-env-data-science.github.io/lectures/xarray/xarray-part2.html)
