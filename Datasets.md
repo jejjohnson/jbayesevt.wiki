@@ -7,6 +7,10 @@
 
 * GUI Downloaded - [Webpage](https://home.chpc.utah.edu/~u0553130/Brian_Blaylock/cgi-bin/goes16_download.cgi)
 
+#### Sentinel
+
+- S1, S2 GEE - [GEE Website](https://developers.google.com/earth-engine/datasets/catalog/sentinel)
+
 ***
 ### Weather Stations
 
