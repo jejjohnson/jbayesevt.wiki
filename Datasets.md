@@ -5,7 +5,7 @@
 
 #### GOES
 
-* GUI Downloaded - [Webpage](https://home.chpc.utah.edu/~u0553130/Brian_Blaylock/cgi-bin/goes16_download.cgi)
+- GUI Downloaded - [Webpage](https://home.chpc.utah.edu/~u0553130/Brian_Blaylock/cgi-bin/goes16_download.cgi)
 - [Goes-2-Go](https://github.com/blaylockbk/goes2go)
 
 #### Sentinel
