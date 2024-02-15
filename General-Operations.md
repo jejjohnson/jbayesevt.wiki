@@ -17,7 +17,7 @@
 > This will be useful for selecting the min/max values of a spatial field possibly over a given threshold.
 
 * [xarray-docs](https://docs.xarray.dev/en/stable/user-guide/computation.html#coarsen-large-arrays)
-
+* xcdat for geospatial weighted averaging - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/spatial-average.html)
 
 ***
 
