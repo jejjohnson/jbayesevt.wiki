@@ -26,3 +26,4 @@
 > This will be a string of operations but we essentially want a workflow to count the number of occurrences given a specific threshold.
 
 * count occurrences over threshold - [xarray-stackoverflow](https://stackoverflow.com/questions/62698837/calculating-percentile-for-each-gridpoint-in-xarray)
+* climate event detection - [Notebook](https://climate-cms.org/posts/2020-09-28-eventdetection.html)
