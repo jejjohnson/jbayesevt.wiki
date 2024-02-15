@@ -8,6 +8,7 @@
 
 * [xarray - StackOverFlow](https://stackoverflow.com/questions/54431557/xarray-use-groupby-to-group-by-every-day-over-a-years-climatological-hourly-n)
 * [xarray-docs](https://docs.xarray.dev/en/stable/user-guide/time-series.html#)
+* xcdat time averages - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/temporal-average.html)
 
 
 ***
