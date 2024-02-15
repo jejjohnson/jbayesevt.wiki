@@ -10,6 +10,7 @@
 #### Sentinel
 
 - S1, S2 GEE - [GEE Website](https://developers.google.com/earth-engine/datasets/catalog/sentinel)
+- [Copernicus Data Space](https://dataspace.copernicus.eu/explore-data)
 
 #### MODIS
 
