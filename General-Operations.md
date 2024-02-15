@@ -15,11 +15,15 @@
 * Resample 
 * Coarsen
 * Rolling
+* Interpolation
 
 **Recipes**
 * Climatology
 * Anomalies
 * Regridding
+* Fill-NANs
+* Calculating Exceedences
+* Discretization 
 
 
 ***
