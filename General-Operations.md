@@ -42,3 +42,4 @@
 * Calculating Seasonality with selectors and masks - [Notebook](https://climate-cms.org/posts/2023-11-04-seasonal-means.html)
 * Removing Climatology with mapping - [Notebook](https://earth-env-data-science.github.io/lectures/xarray/xarray-part2.html)
 * Calculating ENSO with xarray - [Pythia](https://foundations.projectpythia.org/core/xarray/enso-xarray.html)
+* Simple Example with Hostorical Period - [Notebook](https://tutorials.dkrz.de/use-case_ensemble-analysis_intake-xarray_cmip6.html)
