@@ -15,6 +15,7 @@
 #### MODIS
 
 - MODIS L2+ - [GEE Website](https://developers.google.com/earth-engine/datasets/catalog/modis)
+- [EarthAccess](https://github.com/nsidc/earthaccess/)
 
 #### LANDSAT
 
