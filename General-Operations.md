@@ -27,3 +27,10 @@
 
 * count occurrences over threshold - [xarray-stackoverflow](https://stackoverflow.com/questions/62698837/calculating-percentile-for-each-gridpoint-in-xarray)
 * climate event detection - [Notebook](https://climate-cms.org/posts/2020-09-28-eventdetection.html)
+
+
+***
+
+**Regions**
+
+* regions and zonal statistics - [Notebook](https://climate-cms.org/posts/2023-07-05-select-region-shapefile.html)
