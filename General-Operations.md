@@ -11,6 +11,15 @@
 
 </details>
 
+***
+
+* Functions - Unary Binary, etc
+* Grouped Computations
+* Windowed Computations
+
+
+***
+
 **High-Level Operations**
 * Resample 
 * Coarsen
