@@ -61,3 +61,12 @@
 
 * Calculating Anomalies with Climatology and Weighted Means - [Notebook](https://comptools.climatematch.io/tutorials/W1D1_ClimateSystemOverview/student/W1D1_Tutorial6.html)
 * xcdat for anomalies - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/climatology-and-departures.html)
+
+
+***
+
+**Regridding**
+
+
+* xcdat for horizontal regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-horizontal.html)
+* xcdat for vertical regridding - [Notebook](https://xcdat.readthedocs.io/en/latest/examples/regridding-vertical.html)
