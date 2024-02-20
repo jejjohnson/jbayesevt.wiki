@@ -71,8 +71,8 @@ $$
 
 $$
 \begin{aligned}
-y_t &\sim p(y_t|z_t) \\
-z_t &\sim p(z_t|z_{t-1}) \\
-z_0 &\sim p(z_0)
+\text{Emission Model}: && && y_t &\sim p(y_t|z_t) \\
+\text{Transmission Model}: && && z_t &\sim p(z_t|z_{t-1}) \\
+\text{Initial State}: && && z_0 &\sim p(z_0)
 \end{aligned}
 $$
