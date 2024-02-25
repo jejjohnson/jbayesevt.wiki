@@ -18,6 +18,16 @@ Some snippets for using the Earth2MIP
 * Run Inference Function - [Earth2MIP](https://github.com/NVIDIA/earth2mip/blob/main/earth2mip/inference_ensemble.py)
 
 
+***
+**Ensemble Inference**
+
+> This is an example of how we can run ensemble inference.
+
+* Simple Example with Earth2MIP - [Earth2MIP](https://github.com/NVIDIA/earth2mip/blob/main/examples/utils/workflows/run_ensemble_model_noise.py)
+
+**Note**: we can manually override the data source within the config by providing a `data_source` argument within the `run_inference` function.
+
+***
 **Distributed Setup**
 
 > Here, we show how one can use multiple devices.
