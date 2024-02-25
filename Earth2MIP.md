@@ -9,12 +9,13 @@ Some snippets for using the Earth2MIP
 * Example with Loop - [Source - Earth2MIP](https://github.com/NVIDIA/earth2mip/blob/main/examples/utils/workflows/dlwp.py)
 * Example with Loop & PSD Decomposition - [Earth2MIP](https://github.com/NVIDIA/earth2mip/blob/main/examples/utils/workflows/fcn.py) | [Earth2MIP](https://github.com/NVIDIA/earth2mip/blob/main/examples/utils/workflows/fcnv2_sm.py)
 
-
+***
 **Manual Step API**
 
 > Here we show how we can manually step through our TimeStepper.
 
-[Source - Simple Script](https://github.com/NVIDIA/earth2mip/blob/main/examples/utils/workflows/graphcast_simple.py)
+* [Source - Simple Script](https://github.com/NVIDIA/earth2mip/blob/main/examples/utils/workflows/graphcast_simple.py)
+* Run Inference Function - [Earth2MIP](https://github.com/NVIDIA/earth2mip/blob/main/earth2mip/inference_ensemble.py)
 
 
 **Distributed Setup**
