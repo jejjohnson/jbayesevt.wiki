@@ -9,7 +9,7 @@
 
 **Operations**
 - Sampling - Prior, Posterior
-- Predictions - Samples, Mean, Standard Deviation
+- Predictions - Posterior Samples, Guide, Mean, Standard Deviation
 - Gradient - Covariates (Variables, Coordinates)
 - Run Inference - MLE, MAP, VI, MCMC
 
